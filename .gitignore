@@ -1,0 +1,28 @@
+# Environment variables
+.env*
+!.env.example
+
+# Node modules
+node_modules/
+
+# Generated files
+/tmp
+*.xlsx
+/output/
+raw-data
+deployment.zip
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# AWS files
+cloudformation.yaml
+
+# Log files
+maiass.log
+

@@ -1,0 +1,18 @@
+{
+  "name": "lambda-boilerplate",
+  "version": "1.0.0",
+  "description": "Lambda boilerplate with email and Slack functionality, based on wpeplugins framework.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-ses": "^3.726.1",
+    "mime-types": "^2.1.35"
+  },
+  "devDependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
